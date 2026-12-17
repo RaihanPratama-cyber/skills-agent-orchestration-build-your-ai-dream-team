@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "name": "Community Portal",
+      "owner": "Maya Chen",
+      "status": "active",
+      "recentActivity": "Member directory review completed yesterday",
+      "priority": "high",
+      "summary": "Build a welcoming home for community updates, events, and member resources."
+    },
+    {
+      "name": "Insights Dashboard",
+      "owner": "Jordan Lee",
+      "status": "at-risk",
+      "recentActivity": "Data pipeline testing is waiting on a refreshed sample",
+      "priority": "high",
+      "summary": "Give teams a reliable view of the metrics they use to make decisions."
+    },
+    {
+      "name": "Design System Refresh",
+      "owner": "Sam Rivera",
+      "status": "active",
+      "recentActivity": "Button and form patterns approved this week",
+      "priority": "medium",
+      "summary": "Make shared interface patterns more consistent and easier to contribute to."
+    },
+    {
+      "name": "Archive Migration",
+      "owner": "Avery Patel",
+      "status": "paused",
+      "recentActivity": "Migration plan is ready for the next maintenance window",
+      "priority": "low",
+      "summary": "Move legacy project records into the searchable archive with their history intact."
+    },
+    {
+      "name": "Onboarding Guide",
+      "owner": "Taylor Brooks",
+      "status": "complete",
+      "recentActivity": "Contributor guide published on Monday",
+      "priority": "low",
+      "summary": "Help new contributors find their first task and understand the team's workflow."
+    }
+  ]
+}
